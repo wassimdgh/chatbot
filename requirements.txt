@@ -1,0 +1,26 @@
+pdfplumber
+pdf2image
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+openai
+fastapi
+uvicorn
+python-multipart
+Pillow
+PyMuPDF
+python-dotenv
+pillow
+numpy
+tiktoken
+python-dotenv
+requests
+
+# RAG additions
+chromadb
+sentence-transformers
+psutil
+# Optional for local image captioning (BLIP). If not installed, will fallback.
+transformers
+# torch  # optional for BLIP; install a CUDA/CPU build suitable for your system

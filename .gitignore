@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Data / databases
+vectorstore/
+*.sqlite3
+
+# Logs
+.log
+
+# Node (extension folder)
+extension/node_modules/
+
+# Ignore secrets file
+.env

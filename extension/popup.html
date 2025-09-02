@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L-Mobile Chatbot</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 L-Mobile Chatbot</h1>
+            <p class="subtitle">Ask questions about L-Mobile documentation</p>
+        </header>
+        
+        <div class="chat-container">
+            <div id="chat-messages" class="messages">
+                <div class="message bot">
+                    <div class="message-content">
+                        Hello! I'm your L-Mobile assistant. Ask me anything about the documentation!
+                    </div>
+                </div>
+            </div>
+            
+            <div class="input-container">
+                <textarea 
+                    id="user-input" 
+                    placeholder="Ask a question about L-Mobile..."
+                    rows="3"
+                ></textarea>
+                <button id="send-btn" class="send-button">
+                    <span>Send</span>
+                </button>
+            </div>
+        </div>
+        
+        <div class="status">
+            <div id="status-indicator" class="status-indicator">
+                <span class="status-dot"></span>
+                <span id="status-text">Connecting...</span>
+            </div>
+        </div>
+        
+        <div id="popup-logo" class="popup-logo">🤖</div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html> 
